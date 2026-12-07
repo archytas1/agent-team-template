@@ -1,0 +1,12 @@
+# agent scratch (keep only specs)
+.agents/work/*/*
+!.agents/work/*/spec.md
+.claude/settings.local.json
+.claude/worktrees/
+
+# env / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
